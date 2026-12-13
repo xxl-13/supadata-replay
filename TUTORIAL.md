@@ -1,3 +1,7 @@
+---
+title: Find a spoken word in a YouTube video with Supadata
+layout: default
+---
 # Find a spoken word in a YouTube video with Supadata and Node.js
 
 Suppose you are learning English and want to hear how someone says “in front of” in a real conversation. You remember that the speaker was talking about elephants. You could drag the playhead around until you recognize the scene. Instead, use the word you remember to build a link to the line you want to practice.
