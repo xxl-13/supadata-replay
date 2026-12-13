@@ -1,0 +1,1 @@
+{"name":"supadata-replay","private":true,"type":"module","scripts":{"test":"node --test"},"dependencies":{"@supadata/js":"1.4.0"}}
