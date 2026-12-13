@@ -2,7 +2,7 @@
 
 Remember one word from a YouTube video? Find each caption containing it and jump back to the start of that line. Useful for replaying pronunciation or checking a quote in context.
 
-[Read the tutorial](TUTORIAL.md) · [Watch the walkthrough](replay.mp4) · [Try the example result](https://youtu.be/jNQXAC9IVRw?t=1)
+[Read the tutorial](https://xxl-13.github.io/supadata-replay/TUTORIAL.html) · [Watch the walkthrough](https://xxl-13.github.io/supadata-replay/) · [Try the example result](https://youtu.be/jNQXAC9IVRw?t=1)
 
 ## Try it
 
